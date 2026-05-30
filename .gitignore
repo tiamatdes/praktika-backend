@@ -1,0 +1,45 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Laravel
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Database (SQLite — local data)
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sqlite-wal
+/database/*.sqlite-shm
+
+# Logs & cache
+*.log
+.phpunit.result.cache
+.phpunit.cache
+.phpactor.json
+
+# IDE & OS
+/.idea
+/.vscode
+/.nova
+/.zed
+/.cursor
+/.codex
+.DS_Store
+Thumbs.db
+
+# Misc
+/auth.json
+Homestead.json
+Homestead.yaml
+_ide_helper.php
